@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:47:14+05:30",
+  "generated_at": "2026-11-29T17:54:23+05:30",
   "profile": {
     "id": "2120408171311517696",
     "username": "paras_raju_",
@@ -28,7 +28,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 15,
+        "impression_count": 19,
         "bookmark_count": 0
       }
     },
@@ -164,7 +164,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 31,
+        "impression_count": 33,
         "bookmark_count": 0
       }
     },
@@ -181,7 +181,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 136,
+        "impression_count": 163,
         "bookmark_count": 0
       }
     },
@@ -343,9 +343,9 @@
       "url": "https://x.com/paras_raju_/status/2126311651078988084",
       "created_at": "2026-11-27T13:46:17.000Z",
       "text": "@plusxbt same pr in 5.5 min, then release day hits and everyone discovers they're an intern",
-      "type": "post",
-      "in_reply_to_username": null,
-      "in_reply_to_id": null,
+      "type": "reply",
+      "in_reply_to_username": "plusxbt",
+      "in_reply_to_id": "2126310088524656687",
       "public_metrics": {
         "like_count": 0,
         "reply_count": 0,
@@ -402,7 +402,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 3071,
+        "impression_count": 3072,
         "bookmark_count": 1
       }
     },
@@ -419,7 +419,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 42,
+        "impression_count": 43,
         "bookmark_count": 0
       }
     },
@@ -745,7 +745,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 15,
+        "impression_count": 19,
         "bookmark_count": 0
       }
     },
@@ -817,7 +817,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 29,
+        "impression_count": 31,
         "bookmark_count": 0
       }
     },
@@ -871,7 +871,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 254,
+        "impression_count": 255,
         "bookmark_count": 0
       }
     },
@@ -945,7 +945,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 15,
+        "impression_count": 19,
         "bookmark_count": 0
       }
     },
@@ -1017,7 +1017,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 29,
+        "impression_count": 31,
         "bookmark_count": 0
       }
     },
@@ -1071,7 +1071,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 254,
+        "impression_count": 255,
         "bookmark_count": 0
       }
     },
