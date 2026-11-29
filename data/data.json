@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:37:53+05:30",
+  "generated_at": "2026-11-29T11:53:46+05:30",
   "profile": {
     "id": "2120408171311517696",
     "username": "paras_raju_",
@@ -8,7 +8,7 @@
     "profile_image_url": "https://pbs.twimg.com/profile_images/2120408719897059328/rGKRuF8a_normal.jpg",
     "verified": true,
     "public_metrics": {
-      "followers_count": 1,
+      "followers_count": 0,
       "following_count": 5,
       "tweet_count": 42,
       "like_count": 4
@@ -28,7 +28,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 7,
+        "impression_count": 13,
         "bookmark_count": 0
       }
     },
@@ -181,7 +181,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 125,
+        "impression_count": 127,
         "bookmark_count": 0
       }
     },
@@ -189,7 +189,7 @@
       "id": "2126661067271004274",
       "url": "https://x.com/paras_raju_/status/2126661067271004274",
       "created_at": "2026-11-28T12:54:44.000Z",
-      "text": "classic dropdown bug: the menu renders in a portal, you click inside it, and your outside-click handler closes it anyway\n\nreact-dismiss is a tiny hook for that. pass the portal ref and those clicks count as inside. escape closes it too\n\nnpm i react-dismiss\nhttps://github.com/parasraju/react-dismiss",
+      "text": "classic dropdown bug: the menu renders in a portal, you click inside it, and your outside-click handler closes it anyway\n\nreact-dismiss is a tiny hook for that. pass the portal ref and those clicks count as inside. escape closes it too\n\nnpm i react-dismiss\nhttps://t.co/PonljLNhnr",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -206,7 +206,7 @@
       "id": "2126581480461566326",
       "url": "https://x.com/paras_raju_/status/2126581480461566326",
       "created_at": "2026-11-28T07:38:29.000Z",
-      "text": "my notes app is just a folder of .md files now. grep is the search, git is the sync. built locus around that: https://github.com/parasraju/locus",
+      "text": "my notes app is just a folder of .md files now. grep is the search, git is the sync. built locus around that: https://t.co/dDhzLEW1MT",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -223,7 +223,7 @@
       "id": "2126358442034213110",
       "url": "https://x.com/paras_raju_/status/2126358442034213110",
       "created_at": "2026-11-27T16:52:13.000Z",
-      "text": "334 contributions this year, 14 followers. the green squares are doing all the networking\n\ndrop your github below, i'll check out your pinned repos https://x.com/paras_raju_/status/2126358442034213110/photo/1",
+      "text": "334 contributions this year, 14 followers. the green squares are doing all the networking\n\ndrop your github below, i'll check out your pinned repos https://t.co/5vrlhK5Xb4",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -317,7 +317,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 33,
+        "impression_count": 34,
         "bookmark_count": 0
       }
     },
@@ -359,7 +359,7 @@
       "id": "2126301298706223441",
       "url": "https://x.com/paras_raju_/status/2126301298706223441",
       "created_at": "2026-11-27T13:05:09.000Z",
-      "text": "duplicate keys in .env are sneaky. API_KEY set twice and the later one silently wins, nobody notices till prod\n\nenvpeek check .env flags that (plus unclosed quotes and keys missing vs .env.example) without printing the values\n\nnpx envpeek\nhttps://github.com/parasraju/environmental-peek",
+      "text": "duplicate keys in .env are sneaky. API_KEY set twice and the later one silently wins, nobody notices till prod\n\nenvpeek check .env flags that (plus unclosed quotes and keys missing vs .env.example) without printing the values\n\nnpx envpeek\nhttps://t.co/HJjlGEqkLk",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -376,7 +376,7 @@
       "id": "2126271004091601267",
       "url": "https://x.com/paras_raju_/status/2126271004091601267",
       "created_at": "2026-11-27T11:04:46.000Z",
-      "text": "i got tired of notes that only live inside one app. so i built locus: a local-first markdown workspace where every note is just a .md file on your disk. leave whenever you want.\n\nhttps://github.com/parasraju/locus",
+      "text": "i got tired of notes that only live inside one app. so i built locus: a local-first markdown workspace where every note is just a .md file on your disk. leave whenever you want.\n\nhttps://t.co/dDhzLEW1MT",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -402,7 +402,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 3063,
+        "impression_count": 3070,
         "bookmark_count": 1
       }
     },
@@ -419,7 +419,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 39,
+        "impression_count": 42,
         "bookmark_count": 0
       }
     },
@@ -546,7 +546,7 @@
       "id": "2122296492887101842",
       "url": "https://x.com/paras_raju_/status/2122296492887101842",
       "created_at": "2026-11-16T11:51:28.000Z",
-      "text": "also on npm https://npmjs.com/package/hexlens",
+      "text": "also on npm https://www.npmjs.com/package/hexlens",
       "type": "reply",
       "in_reply_to_username": "paras_raju_",
       "in_reply_to_id": "2122296355263504621",
@@ -745,7 +745,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 7,
+        "impression_count": 13,
         "bookmark_count": 0
       }
     },
@@ -871,7 +871,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 252,
+        "impression_count": 253,
         "bookmark_count": 0
       }
     },
@@ -945,7 +945,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 7,
+        "impression_count": 13,
         "bookmark_count": 0
       }
     },
@@ -1071,7 +1071,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 252,
+        "impression_count": 253,
         "bookmark_count": 0
       }
     },
@@ -1134,13 +1134,10 @@
     "Snapshot taken from public X reads for @paras_raju_ (user id 2120408171311517696). This file does not refresh on its own.",
     "All 42 posts currently listed on the account are included, matching the profile tweet_count.",
     "There were no quote posts or reposts in this set.",
-    "Comments were collected from an X search for to:paras_raju_ (18 results, then a follow-up page with 0 results) and from the mentions timeline (10 results, then a follow-up page with 0 results). His own thread replies that appeared in the to: search were excluded from comments and mentions.",
-    "The mentions timeline only returned the 10 most recent mentions (back to 2026-11-27). The 2026-11-15 comment from @NabhaniMehdi was found via the to:paras_raju_ search and is included in both comments and mentions because it replies to him and mentions him.",
-    "Expanding the mention @v3 failed because that user is suspended; the posts that mention v3 are still included.",
-    "The plumber launch post (2121896760675119218) is longer than 280 characters; the full text comes from X's note_post field. Other posts used the text field returned by X.",
-    "t.co short links in post text were replaced with the expanded_url (or unwound_url) from X entities when that expansion was returned.",
-    "Like, reply, retweet, quote, bookmark, and impression counts are public_metrics as returned by X at snapshot time. Some detail lookups used retweet_count under the name repost_count; those were mapped to retweet_count.",
-    "replied_by_me is true when one of his 42 posts is a direct reply to that comment id.",
+    "Comments were collected from an X search for to:paras_raju_ (18 results across 2 page(s), last page 0) and from the mentions timeline (10 results across 2 page(s), last page 0). His own posts were excluded from comments and mentions.",
+    "The mentions timeline returned 10 mention(s) (oldest at 2026-11-27T04:57:17.000Z). Older mentions may still appear if they showed up in the to:paras_raju_ search.",
+    "replied_by_me is true when one of his posts is a direct reply to that comment id.",
+    "Like, reply, retweet, quote, bookmark, and impression counts are public_metrics as returned by X at snapshot time.",
     "created_at values are the UTC timestamps returned by X (suffix Z). generated_at is in IST (UTC+05:30)."
   ]
 }
