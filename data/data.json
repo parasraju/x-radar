@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:54:23+05:30",
+  "generated_at": "2026-11-29T20:53:55+05:30",
   "profile": {
     "id": "2120408171311517696",
     "username": "paras_raju_",
@@ -10,11 +10,28 @@
     "public_metrics": {
       "followers_count": 0,
       "following_count": 5,
-      "tweet_count": 42,
+      "tweet_count": 43,
       "like_count": 4
     }
   },
   "posts": [
+    {
+      "id": "2127051548434010460",
+      "url": "https://x.com/paras_raju_/status/2127051548434010460",
+      "created_at": "2026-11-29T14:46:22.000Z",
+      "text": "locus v0.2.0 is out for windows. cleaner light/dark look, keyboard focus ring, and fixes for CRLF notes and faster single-note saves. markdown on disk, local-first.\n\nhttps://t.co/zRckxSPowV",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    },
     {
       "id": "2126901304186261602",
       "url": "https://x.com/paras_raju_/status/2126901304186261602",
@@ -28,7 +45,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 19,
+        "impression_count": 22,
         "bookmark_count": 0
       }
     },
@@ -164,7 +181,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 33,
+        "impression_count": 34,
         "bookmark_count": 0
       }
     },
@@ -181,7 +198,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 163,
+        "impression_count": 181,
         "bookmark_count": 0
       }
     },
@@ -189,7 +206,7 @@
       "id": "2126661067271004274",
       "url": "https://x.com/paras_raju_/status/2126661067271004274",
       "created_at": "2026-11-28T12:54:44.000Z",
-      "text": "classic dropdown bug: the menu renders in a portal, you click inside it, and your outside-click handler closes it anyway\n\nreact-dismiss is a tiny hook for that. pass the portal ref and those clicks count as inside. escape closes it too\n\nnpm i react-dismiss\nhttps://github.com/parasraju/react-dismiss",
+      "text": "classic dropdown bug: the menu renders in a portal, you click inside it, and your outside-click handler closes it anyway\n\nreact-dismiss is a tiny hook for that. pass the portal ref and those clicks count as inside. escape closes it too\n\nnpm i react-dismiss\nhttps://t.co/PonljLNhnr",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -206,7 +223,7 @@
       "id": "2126581480461566326",
       "url": "https://x.com/paras_raju_/status/2126581480461566326",
       "created_at": "2026-11-28T07:38:29.000Z",
-      "text": "my notes app is just a folder of .md files now. grep is the search, git is the sync. built locus around that: https://github.com/parasraju/locus",
+      "text": "my notes app is just a folder of .md files now. grep is the search, git is the sync. built locus around that: https://t.co/dDhzLEW1MT",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -223,7 +240,7 @@
       "id": "2126358442034213110",
       "url": "https://x.com/paras_raju_/status/2126358442034213110",
       "created_at": "2026-11-27T16:52:13.000Z",
-      "text": "334 contributions this year, 14 followers. the green squares are doing all the networking\n\ndrop your github below, i'll check out your pinned repos https://x.com/paras_raju_/status/2126358442034213110/photo/1",
+      "text": "334 contributions this year, 14 followers. the green squares are doing all the networking\n\ndrop your github below, i'll check out your pinned repos https://t.co/5vrlhK5Xb4",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -266,7 +283,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 36,
+        "impression_count": 37,
         "bookmark_count": 0
       }
     },
@@ -359,7 +376,7 @@
       "id": "2126301298706223441",
       "url": "https://x.com/paras_raju_/status/2126301298706223441",
       "created_at": "2026-11-27T13:05:09.000Z",
-      "text": "duplicate keys in .env are sneaky. API_KEY set twice and the later one silently wins, nobody notices till prod\n\nenvpeek check .env flags that (plus unclosed quotes and keys missing vs .env.example) without printing the values\n\nnpx envpeek\nhttps://github.com/parasraju/environmental-peek",
+      "text": "duplicate keys in .env are sneaky. API_KEY set twice and the later one silently wins, nobody notices till prod\n\nenvpeek check .env flags that (plus unclosed quotes and keys missing vs .env.example) without printing the values\n\nnpx envpeek\nhttps://t.co/HJjlGEqkLk",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -376,7 +393,7 @@
       "id": "2126271004091601267",
       "url": "https://x.com/paras_raju_/status/2126271004091601267",
       "created_at": "2026-11-27T11:04:46.000Z",
-      "text": "i got tired of notes that only live inside one app. so i built locus: a local-first markdown workspace where every note is just a .md file on your disk. leave whenever you want.\n\nhttps://github.com/parasraju/locus",
+      "text": "i got tired of notes that only live inside one app. so i built locus: a local-first markdown workspace where every note is just a .md file on your disk. leave whenever you want.\n\nhttps://t.co/dDhzLEW1MT",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -419,7 +436,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 43,
+        "impression_count": 44,
         "bookmark_count": 0
       }
     },
@@ -745,7 +762,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 19,
+        "impression_count": 24,
         "bookmark_count": 0
       }
     },
@@ -781,7 +798,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 4,
+        "impression_count": 6,
         "bookmark_count": 0
       }
     },
@@ -817,7 +834,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 31,
+        "impression_count": 32,
         "bookmark_count": 0
       }
     },
@@ -945,7 +962,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 19,
+        "impression_count": 24,
         "bookmark_count": 0
       }
     },
@@ -981,7 +998,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 4,
+        "impression_count": 6,
         "bookmark_count": 0
       }
     },
@@ -1017,7 +1034,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 31,
+        "impression_count": 32,
         "bookmark_count": 0
       }
     },
@@ -1132,7 +1149,7 @@
   ],
   "notes": [
     "Snapshot taken from public X reads for @paras_raju_ (user id 2120408171311517696). This file does not refresh on its own.",
-    "All 42 posts currently listed on the account are included, matching the profile tweet_count.",
+    "All 43 posts currently listed on the account are included, matching the profile tweet_count.",
     "There were no quote posts or reposts in this set.",
     "Comments were collected from an X search for to:paras_raju_ (18 results across 2 page(s), last page 0) and from the mentions timeline (10 results across 2 page(s), last page 0). His own posts were excluded from comments and mentions.",
     "The mentions timeline returned 10 mention(s) (oldest at 2026-11-27T04:57:17.000Z). Older mentions may still appear if they showed up in the to:paras_raju_ search.",
