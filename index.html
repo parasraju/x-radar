@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101311">
+  <title>Radar · @paras_raju_</title>
+  <meta name="description" content="A static radar for @paras_raju_ on X. Posts, replies, comments, and mentions from a public snapshot.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body aria-busy="true">
+  <a class="skip" href="#feed">Skip to feed</a>
+  <header class="wrap profile" id="profile">
+    <p class="loading" id="status">Loading snapshot…</p>
+  </header>
+  <main class="wrap">
+    <p class="refresh-note" id="refresh-status" role="status" hidden></p>
+    <section class="tiles" id="tiles" aria-label="Summary"></section>
+
+    <div class="dash">
+      <section class="card" id="chart-card" aria-labelledby="chart-heading">
+        <div class="section-head">
+          <h2 id="chart-heading">Daily activity</h2>
+          <div class="segmented" role="group" aria-label="Chart metric">
+            <button type="button" data-chart="activity" aria-pressed="true">Activity</button>
+            <button type="button" data-chart="impressions" aria-pressed="false">Impressions</button>
+          </div>
+        </div>
+        <div id="chart"></div>
+      </section>
+      <section class="card" id="needs" aria-labelledby="needs-heading">
+        <div class="section-head">
+          <h2 id="needs-heading">Needs a reply</h2>
+        </div>
+        <div id="needs-list"></div>
+      </section>
+    </div>
+
+    <section class="tops" aria-label="Top posts">
+      <div class="card" id="top-impressions"></div>
+      <div class="card" id="top-likes"></div>
+    </section>
+
+    <section class="card feed" id="feed" aria-labelledby="feed-heading">
+      <div class="section-head">
+        <h2 id="feed-heading">Feed</h2>
+      </div>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Feed categories"></div>
+      <div class="toolbar">
+        <label class="search">
+          <span class="sr-only">Search the feed</span>
+          <input id="search" type="search" placeholder="Search text or @handle" autocomplete="off" enterkeyhint="search">
+        </label>
+        <label class="sort">
+          <span class="sr-only">Sort</span>
+          <select id="sort">
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="likes">Most likes</option>
+            <option value="impressions">Most impressions</option>
+            <option value="replies">Most replies</option>
+          </select>
+        </label>
+        <label class="check" id="waiting-label" hidden>
+          <input type="checkbox" id="waiting-only">
+          Needs a reply
+        </label>
+      </div>
+      <p class="feed-meta" id="feed-meta" aria-live="polite"></p>
+      <div id="feed-list" role="tabpanel"></div>
+    </section>
+
+    <details class="card notes" id="notes">
+      <summary>Snapshot notes</summary>
+      <ul id="notes-list"></ul>
+    </details>
+  </main>
+  <footer class="wrap" id="footer"></footer>
+  <noscript>
+    <p class="banner wrap">JavaScript is required to load data/data.json and render this dashboard.</p>
+  </noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

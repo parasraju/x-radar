@@ -1,0 +1,1146 @@
+{
+  "generated_at": "2026-11-29T10:37:53+05:30",
+  "profile": {
+    "id": "2120408171311517696",
+    "username": "paras_raju_",
+    "name": "Paras Raju",
+    "description": "building my small world of softwares.",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2120408719897059328/rGKRuF8a_normal.jpg",
+    "verified": true,
+    "public_metrics": {
+      "followers_count": 1,
+      "following_count": 5,
+      "tweet_count": 42,
+      "like_count": 4
+    }
+  },
+  "posts": [
+    {
+      "id": "2126901304186261602",
+      "url": "https://x.com/paras_raju_/status/2126901304186261602",
+      "created_at": "2026-11-29T04:49:21.000Z",
+      "text": "@FUCORY inventing a DSL in 2026 is just making the agent learn your inside jokes",
+      "type": "reply",
+      "in_reply_to_username": "FUCORY",
+      "in_reply_to_id": "2126897219047670056",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126887521607168294",
+      "url": "https://x.com/paras_raju_/status/2126887521607168294",
+      "created_at": "2026-11-29T03:54:35.000Z",
+      "text": "seeing MCP servers flex 300+ tools like it's a feature. my agent already picks the wrong one out of 12. past a certain point every extra tool is just more context to get confused by",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 0,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126719080065323349",
+      "url": "https://x.com/paras_raju_/status/2126719080065323349",
+      "created_at": "2026-11-28T16:45:15.000Z",
+      "text": "what's the weirdest thing you've ever found inside node_modules",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126719001338237359",
+      "url": "https://x.com/paras_raju_/status/2126719001338237359",
+      "created_at": "2026-11-28T16:44:57.000Z",
+      "text": "@samsom32450 humans read the error and give up. agents read it and retry 400 times",
+      "type": "reply",
+      "in_reply_to_username": "samsom32450",
+      "in_reply_to_id": "2126716821503922322",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126718909151682569",
+      "url": "https://x.com/paras_raju_/status/2126718909151682569",
+      "created_at": "2026-11-28T16:44:35.000Z",
+      "text": "@Decoded08 so claude.md is the standup and skills are the guy you dm. accurate",
+      "type": "reply",
+      "in_reply_to_username": "Decoded08",
+      "in_reply_to_id": "2126677566589108524",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 5,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126713860359061945",
+      "url": "https://x.com/paras_raju_/status/2126713860359061945",
+      "created_at": "2026-11-28T16:24:31.000Z",
+      "text": "the scariest file in a repo now might be the README. \"run this setup script\" used to need a human to copy-paste it. now an agent reads it and just... does it",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672640555229225",
+      "url": "https://x.com/paras_raju_/status/2126672640555229225",
+      "created_at": "2026-11-28T13:40:43.000Z",
+      "text": "@vishwanath_tns it respects the folder structure for about three edits, then starts freelancing",
+      "type": "reply",
+      "in_reply_to_username": "vishwanath_tns",
+      "in_reply_to_id": "2126625901219856725",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672585924501651",
+      "url": "https://x.com/paras_raju_/status/2126672585924501651",
+      "created_at": "2026-11-28T13:40:30.000Z",
+      "text": "@Decoded08 claude.md is the coworker who reintroduces themselves every single meeting",
+      "type": "reply",
+      "in_reply_to_username": "Decoded08",
+      "in_reply_to_id": "2126670931145711801",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 5,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672511106510990",
+      "url": "https://x.com/paras_raju_/status/2126672511106510990",
+      "created_at": "2026-11-28T13:40:12.000Z",
+      "text": "@itsKamadh it's in a chat called \"fix bug\". next to the other 40 chats called \"fix bug\"",
+      "type": "reply",
+      "in_reply_to_username": "itsKamadh",
+      "in_reply_to_id": "2126668290445783047",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 31,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672404785058201",
+      "url": "https://x.com/paras_raju_/status/2126672404785058201",
+      "created_at": "2026-11-28T13:39:47.000Z",
+      "text": "@twtayaan linux reading refs before windows finishes \"calculating time remaining\"",
+      "type": "reply",
+      "in_reply_to_username": "twtayaan",
+      "in_reply_to_id": "2126670696411762843",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 125,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126661067271004274",
+      "url": "https://x.com/paras_raju_/status/2126661067271004274",
+      "created_at": "2026-11-28T12:54:44.000Z",
+      "text": "classic dropdown bug: the menu renders in a portal, you click inside it, and your outside-click handler closes it anyway\n\nreact-dismiss is a tiny hook for that. pass the portal ref and those clicks count as inside. escape closes it too\n\nnpm i react-dismiss\nhttps://github.com/parasraju/react-dismiss",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126581480461566326",
+      "url": "https://x.com/paras_raju_/status/2126581480461566326",
+      "created_at": "2026-11-28T07:38:29.000Z",
+      "text": "my notes app is just a folder of .md files now. grep is the search, git is the sync. built locus around that: https://github.com/parasraju/locus",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126358442034213110",
+      "url": "https://x.com/paras_raju_/status/2126358442034213110",
+      "created_at": "2026-11-27T16:52:13.000Z",
+      "text": "334 contributions this year, 14 followers. the green squares are doing all the networking\n\ndrop your github below, i'll check out your pinned repos https://x.com/paras_raju_/status/2126358442034213110/photo/1",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126355295509098578",
+      "url": "https://x.com/paras_raju_/status/2126355295509098578",
+      "created_at": "2026-11-27T16:39:42.000Z",
+      "text": "@alexanderOpalic @EffectTS_ effect: for when try/catch just didn't have enough generics",
+      "type": "reply",
+      "in_reply_to_username": "alexanderOpalic",
+      "in_reply_to_id": "2126352039592464649",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126355162889404487",
+      "url": "https://x.com/paras_raju_/status/2126355162889404487",
+      "created_at": "2026-11-27T16:39:11.000Z",
+      "text": "@dani_avila7 every token i save gets spent on claude saying 'let me re-read that file' again",
+      "type": "reply",
+      "in_reply_to_username": "dani_avila7",
+      "in_reply_to_id": "2126353385121034518",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 36,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126354894332268724",
+      "url": "https://x.com/paras_raju_/status/2126354894332268724",
+      "created_at": "2026-11-27T16:38:07.000Z",
+      "text": "@eagerworks 'misc changes' is still out there, quietly carrying entire releases",
+      "type": "reply",
+      "in_reply_to_username": "eagerworks",
+      "in_reply_to_id": "2126321293012222293",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 11,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126312294854332417",
+      "url": "https://x.com/paras_raju_/status/2126312294854332417",
+      "created_at": "2026-11-27T13:48:50.000Z",
+      "text": "@emanueledpt asking the ai what you shipped is the new git log",
+      "type": "reply",
+      "in_reply_to_username": "emanueledpt",
+      "in_reply_to_id": "2126300017254371335",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 64,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126312073403465865",
+      "url": "https://x.com/paras_raju_/status/2126312073403465865",
+      "created_at": "2026-11-27T13:47:57.000Z",
+      "text": "@ezcoptery @smokisevdalisi fair, rust finally broke it out of chrome jail. ram sends regards",
+      "type": "reply",
+      "in_reply_to_username": "ezcoptery",
+      "in_reply_to_id": "2126289733588254724",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 33,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126311815000838651",
+      "url": "https://x.com/paras_raju_/status/2126311815000838651",
+      "created_at": "2026-11-27T13:46:56.000Z",
+      "text": "@eagerworks rip 'fixed stuff', the only pr description that never overpromised",
+      "type": "reply",
+      "in_reply_to_username": "eagerworks",
+      "in_reply_to_id": "2126300524303503489",
+      "public_metrics": {
+        "like_count": 2,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 22,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126311651078988084",
+      "url": "https://x.com/paras_raju_/status/2126311651078988084",
+      "created_at": "2026-11-27T13:46:17.000Z",
+      "text": "@plusxbt same pr in 5.5 min, then release day hits and everyone discovers they're an intern",
+      "type": "reply",
+      "in_reply_to_username": "plusxbt",
+      "in_reply_to_id": "2126310088524656687",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 46,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126301298706223441",
+      "url": "https://x.com/paras_raju_/status/2126301298706223441",
+      "created_at": "2026-11-27T13:05:09.000Z",
+      "text": "duplicate keys in .env are sneaky. API_KEY set twice and the later one silently wins, nobody notices till prod\n\nenvpeek check .env flags that (plus unclosed quotes and keys missing vs .env.example) without printing the values\n\nnpx envpeek\nhttps://github.com/parasraju/environmental-peek",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 12,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126271004091601267",
+      "url": "https://x.com/paras_raju_/status/2126271004091601267",
+      "created_at": "2026-11-27T11:04:46.000Z",
+      "text": "i got tired of notes that only live inside one app. so i built locus: a local-first markdown workspace where every note is just a .md file on your disk. leave whenever you want.\n\nhttps://github.com/parasraju/locus",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126265764357288201",
+      "url": "https://x.com/paras_raju_/status/2126265764357288201",
+      "created_at": "2026-11-27T10:43:56.000Z",
+      "text": "@smokisevdalisi a discord client that isn't secretly a chrome tab. bold",
+      "type": "reply",
+      "in_reply_to_username": "smokisevdalisi",
+      "in_reply_to_id": "2126241510270415113",
+      "public_metrics": {
+        "like_count": 23,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 3063,
+        "bookmark_count": 1
+      }
+    },
+    {
+      "id": "2126221007211913279",
+      "url": "https://x.com/paras_raju_/status/2126221007211913279",
+      "created_at": "2026-11-27T07:46:06.000Z",
+      "text": "@LeeLeepenkman nvidia's own libs using bits the compiler pretends don't exist. rules for thee",
+      "type": "reply",
+      "in_reply_to_username": "LeeLeepenkman",
+      "in_reply_to_id": "2126213870578815003",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 39,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126220697361842405",
+      "url": "https://x.com/paras_raju_/status/2126220697361842405",
+      "created_at": "2026-11-27T07:44:52.000Z",
+      "text": "@Joshua_WD agents getting push notifications now. can't wait for mine to ignore them like i do",
+      "type": "reply",
+      "in_reply_to_username": "Joshua_WD",
+      "in_reply_to_id": "2126214669643682174",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126220613933252997",
+      "url": "https://x.com/paras_raju_/status/2126220613933252997",
+      "created_at": "2026-11-27T07:44:32.000Z",
+      "text": "@kernullist nice, nothing humbles a student like opening a packed binary in ghidra first",
+      "type": "reply",
+      "in_reply_to_username": "kernullist",
+      "in_reply_to_id": "2126178525413802021",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126220312609952031",
+      "url": "https://x.com/paras_raju_/status/2126220312609952031",
+      "created_at": "2026-11-27T07:43:20.000Z",
+      "text": "@SubhadipShips 100%. agent can do the homework, it just doesn't get to write the answer key",
+      "type": "reply",
+      "in_reply_to_username": "SubhadipShips",
+      "in_reply_to_id": "2126214743434363260",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 1,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126176509639471476",
+      "url": "https://x.com/paras_raju_/status/2126176509639471476",
+      "created_at": "2026-11-27T04:49:17.000Z",
+      "text": "@SubhadipShips the part i'd watch is whether it can touch .github/workflows while working through review. pushing and fixing feedback is fine, rewriting the checks it's judged by isn't",
+      "type": "reply",
+      "in_reply_to_username": "SubhadipShips",
+      "in_reply_to_id": "2126174425980583991",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 24,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126176401686475141",
+      "url": "https://x.com/paras_raju_/status/2126176401686475141",
+      "created_at": "2026-11-27T04:48:51.000Z",
+      "text": "@rilwis the reset countdown is the part i'd actually use, the weekly limit is the one that sneaks up on people. is it built on the statusline config or something else?",
+      "type": "reply",
+      "in_reply_to_username": "rilwis",
+      "in_reply_to_id": "2126168394827510000",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126176177823862817",
+      "url": "https://x.com/paras_raju_/status/2126176177823862817",
+      "created_at": "2026-11-27T04:47:57.000Z",
+      "text": "@kernullist ghidrasql is a smart pick for students, xrefs as sql tables just clicks. are you doing a triage step first (strings, imports, packed or not) before they open ghidra?",
+      "type": "reply",
+      "in_reply_to_username": "kernullist",
+      "in_reply_to_id": "2126163632941879703",
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 41,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126173153344844282",
+      "url": "https://x.com/paras_raju_/status/2126173153344844282",
+      "created_at": "2026-11-27T04:35:56.000Z",
+      "text": "letting an agent fix ci and then approve its own pr feels like grading your own exam\n\nfine for lint fixes. but once it can edit the workflow file it's also editing the rules it gets checked against\n\nkeep .github/workflows out of its write scope",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2122296492887101842",
+      "url": "https://x.com/paras_raju_/status/2122296492887101842",
+      "created_at": "2026-11-16T11:51:28.000Z",
+      "text": "also on npm https://npmjs.com/package/hexlens",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2122296355263504621",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2122296355263504621",
+      "url": "https://x.com/paras_raju_/status/2122296355263504621",
+      "created_at": "2026-11-16T11:50:56.000Z",
+      "text": "made a thing that tells you what a binary is actually made of\n\npoint it at an exe, elf, mach-o or wasm file and it shows the compiler, language, libraries, security flags and whether it's packed. no ghidra or ida, just node\n\nnpx hexlens analyze ./yourfile\n\nhttps://github.com/parasraju/hexlens",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 27,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121916577217933635",
+      "url": "https://x.com/paras_raju_/status/2121916577217933635",
+      "created_at": "2026-11-15T10:41:49.000Z",
+      "text": "@v3 the tool is plumber. no llm, runs offline, checks for leaked keys, risky github actions and ai leftovers\n\nnpx plumber-linter\n\nhttps://plumber-7dv.pages.dev/\nhttps://github.com/parasraju/plumber",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121916411081523222",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121916411081523222",
+      "url": "https://x.com/paras_raju_/status/2121916411081523222",
+      "created_at": "2026-11-15T10:41:10.000Z",
+      "text": "@v3 smaller stuff:\n- 13 curl | sh installs in dockerfiles and ci across 8 repos\n- 30+ empty catch {} blocks in first-party code\n- one literal \"// ... existing code ...\" an ai edit left behind in a 60k+ star repo",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121914889144840518",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121914889144840518",
+      "url": "https://x.com/paras_raju_/status/2121914889144840518",
+      "created_at": "2026-11-15T10:35:07.000Z",
+      "text": "@v3 16 of 31 use pull_request_target. most are label or cla bots, which is fine\n\nbut one checks out the fork's code and pip installs it in that context. that's the textbook \"pwn request\" setup. not naming it here",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121914815467638808",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 13,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121914815467638808",
+      "url": "https://x.com/paras_raju_/status/2121914815467638808",
+      "created_at": "2026-11-15T10:34:49.000Z",
+      "text": "the ci side is messier\n\n223 of 682 third-party action refs point at a tag like @v3 instead of a commit sha. tags can be moved, that's how the tj-actions/changed-files compromise spread\n\nonly 11 of 31 repos pin everything",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121914728964366647",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 9,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121914728964366647",
+      "url": "https://x.com/paras_raju_/status/2121914728964366647",
+      "created_at": "2026-11-15T10:34:29.000Z",
+      "text": "good news first: zero real leaked api keys\n\nplumber raised 14 secret alerts and every one was a placeholder, a fake test key or a dev-only .env default. these teams are careful with keys",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121914605681152077",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 19,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121914605681152077",
+      "url": "https://x.com/paras_raju_/status/2121914605681152077",
+      "created_at": "2026-11-15T10:33:59.000Z",
+      "text": "i scanned 31 of the biggest ai repos on github (agent frameworks, mcp servers, coding agents, ~2.5M stars combined) for ci/cd and secret issues\n\n17 of them pull in third-party github actions that aren't pinned to a commit",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 31,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121899672117678311",
+      "url": "https://x.com/paras_raju_/status/2121899672117678311",
+      "created_at": "2026-11-15T09:34:39.000Z",
+      "text": "@rauchg the verification gate on push is the part that actually matters. i built a small offline one that flags leaked api keys, leftover \"// ... existing code ...\" comments and sketchy github actions before the agent ships them\n\nnpx plumber-linter",
+      "type": "reply",
+      "in_reply_to_username": "rauchg",
+      "in_reply_to_id": "2121711321347715093",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 44,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121897240134353161",
+      "url": "https://x.com/paras_raju_/status/2121897240134353161",
+      "created_at": "2026-11-15T09:24:59.000Z",
+      "text": "if you use Claude Code:\n\nclaude mcp add plumber -- npx -y @parasraju/plumber-mcp\n\nthen just ask it to scan the repo. you get stuff like:\n\n[CRITICAL] Leaked OpenAI / Model API Key — src/config.js:14\nfix: move the secret to .env\n\nworks in Cursor, opencode and VS Code Copilot too",
+      "type": "reply",
+      "in_reply_to_username": "paras_raju_",
+      "in_reply_to_id": "2121896760675119218",
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 25,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121896760675119218",
+      "url": "https://x.com/paras_raju_/status/2121896760675119218",
+      "created_at": "2026-11-15T09:23:05.000Z",
+      "text": "AI agents love leaving API keys and \"// ... existing code ...\" in your commits\n\nso I built plumber. it scans your repo and GitHub Actions for leaked secrets, dead code and sketchy workflow stuff. no LLM, runs offline, takes milliseconds\n\nnpx plumber-linter\n\nthere's an MCP server too if you want Claude Code or Cursor to run it for you\n\nhttp://github.com/parasraju/plumber",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 2,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 55,
+        "bookmark_count": 1
+      }
+    }
+  ],
+  "comments": [
+    {
+      "id": "2126901880295166117",
+      "url": "https://x.com/FUCORY/status/2126901880295166117",
+      "created_at": "2026-11-29T04:51:38.000Z",
+      "author_username": "FUCORY",
+      "author_name": "fucory",
+      "text": "@paras_raju_ Which is exactly how engineering a maintainable codebase for an enterprise works! You invent some inside jokes. Everybody learns and follows the inside jokes.",
+      "on_post_id": "2126901304186261602",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126724888513941647",
+      "url": "https://x.com/samsom32450/status/2126724888513941647",
+      "created_at": "2026-11-28T17:08:20.000Z",
+      "author_username": "samsom32450",
+      "author_name": "samsom",
+      "text": "@paras_raju_ oops yes friend",
+      "on_post_id": "2126719001338237359",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126722901319590054",
+      "url": "https://x.com/Decoded08/status/2126722901319590054",
+      "created_at": "2026-11-28T17:00:26.000Z",
+      "author_username": "Decoded08",
+      "author_name": "Decoded",
+      "text": "@paras_raju_ pretty much. the catch is the dm only lands if the description is specific, since that's all claude sees before deciding to call the skill.",
+      "on_post_id": "2126718909151682569",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126677566589108524",
+      "url": "https://x.com/Decoded08/status/2126677566589108524",
+      "created_at": "2026-11-28T14:00:18.000Z",
+      "author_username": "Decoded08",
+      "author_name": "Decoded",
+      "text": "@paras_raju_ and a skill is the coworker who only speaks when you say their name. keep CLAUDE.md for what every turn needs, move occasional workflows into skills.",
+      "on_post_id": "2126672585924501651",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672918063309174",
+      "url": "https://x.com/itsKamadh/status/2126672918063309174",
+      "created_at": "2026-11-28T13:41:49.000Z",
+      "author_username": "itsKamadh",
+      "author_name": "Kamadh",
+      "text": "@paras_raju_ You never know which bug it was 😂",
+      "on_post_id": "2126672511106510990",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 29,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126360079356084286",
+      "url": "https://x.com/alexanderOpalic/status/2126360079356084286",
+      "created_at": "2026-11-27T16:58:43.000Z",
+      "author_username": "alexanderOpalic",
+      "author_name": "Alex",
+      "text": "@paras_raju_ @EffectTS_ Haha",
+      "on_post_id": "2126355295509098578",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126321293012222293",
+      "url": "https://x.com/eagerworks/status/2126321293012222293",
+      "created_at": "2026-11-27T14:24:36.000Z",
+      "author_username": "eagerworks",
+      "author_name": "eagerworks | software development agency",
+      "text": "@paras_raju_ Honestly the most humble PR description ever written 😂 RIP",
+      "on_post_id": "2126311815000838651",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126289733588254724",
+      "url": "https://x.com/ezcoptery/status/2126289733588254724",
+      "created_at": "2026-11-27T12:19:11.000Z",
+      "author_username": "ezcoptery",
+      "author_name": "⚪ ez",
+      "text": "@paras_raju_ @smokisevdalisi New rust one isn't",
+      "on_post_id": "2126265764357288201",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 3,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 252,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126214743434363260",
+      "url": "https://x.com/SubhadipShips/status/2126214743434363260",
+      "created_at": "2026-11-27T07:21:12.000Z",
+      "author_username": "SubhadipShips",
+      "author_name": "Sub 🌱",
+      "text": "@paras_raju_ The checks part should be a human part",
+      "on_post_id": "2126176509639471476",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126178525413802021",
+      "url": "https://x.com/kernullist/status/2126178525413802021",
+      "created_at": "2026-11-27T04:57:17.000Z",
+      "author_username": "kernullist",
+      "author_name": "kernullist",
+      "text": "@paras_raju_ Thanks! Yes, I plan to introduce that step right after teaching them the basics",
+      "on_post_id": "2126176177823862817",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 43,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121998453366562817",
+      "url": "https://x.com/NabhaniMehdi/status/2121998453366562817",
+      "created_at": "2026-11-15T16:07:10.000Z",
+      "author_username": "NabhaniMehdi",
+      "author_name": "Mehdi Nabhani",
+      "text": "@paras_raju_ Catching the existing code placeholder alone would save people from shipping broken files. Running it as a pre-commit hook stops those before they ever reach a PR.",
+      "on_post_id": "2121896760675119218",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    }
+  ],
+  "mentions": [
+    {
+      "id": "2126901880295166117",
+      "url": "https://x.com/FUCORY/status/2126901880295166117",
+      "created_at": "2026-11-29T04:51:38.000Z",
+      "author_username": "FUCORY",
+      "author_name": "fucory",
+      "text": "@paras_raju_ Which is exactly how engineering a maintainable codebase for an enterprise works! You invent some inside jokes. Everybody learns and follows the inside jokes.",
+      "on_post_id": "2126901304186261602",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 7,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126724888513941647",
+      "url": "https://x.com/samsom32450/status/2126724888513941647",
+      "created_at": "2026-11-28T17:08:20.000Z",
+      "author_username": "samsom32450",
+      "author_name": "samsom",
+      "text": "@paras_raju_ oops yes friend",
+      "on_post_id": "2126719001338237359",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126722901319590054",
+      "url": "https://x.com/Decoded08/status/2126722901319590054",
+      "created_at": "2026-11-28T17:00:26.000Z",
+      "author_username": "Decoded08",
+      "author_name": "Decoded",
+      "text": "@paras_raju_ pretty much. the catch is the dm only lands if the description is specific, since that's all claude sees before deciding to call the skill.",
+      "on_post_id": "2126718909151682569",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 4,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126677566589108524",
+      "url": "https://x.com/Decoded08/status/2126677566589108524",
+      "created_at": "2026-11-28T14:00:18.000Z",
+      "author_username": "Decoded08",
+      "author_name": "Decoded",
+      "text": "@paras_raju_ and a skill is the coworker who only speaks when you say their name. keep CLAUDE.md for what every turn needs, move occasional workflows into skills.",
+      "on_post_id": "2126672585924501651",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 6,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126672918063309174",
+      "url": "https://x.com/itsKamadh/status/2126672918063309174",
+      "created_at": "2026-11-28T13:41:49.000Z",
+      "author_username": "itsKamadh",
+      "author_name": "Kamadh",
+      "text": "@paras_raju_ You never know which bug it was 😂",
+      "on_post_id": "2126672511106510990",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 29,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126360079356084286",
+      "url": "https://x.com/alexanderOpalic/status/2126360079356084286",
+      "created_at": "2026-11-27T16:58:43.000Z",
+      "author_username": "alexanderOpalic",
+      "author_name": "Alex",
+      "text": "@paras_raju_ @EffectTS_ Haha",
+      "on_post_id": "2126355295509098578",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 18,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126321293012222293",
+      "url": "https://x.com/eagerworks/status/2126321293012222293",
+      "created_at": "2026-11-27T14:24:36.000Z",
+      "author_username": "eagerworks",
+      "author_name": "eagerworks | software development agency",
+      "text": "@paras_raju_ Honestly the most humble PR description ever written 😂 RIP",
+      "on_post_id": "2126311815000838651",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 23,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126289733588254724",
+      "url": "https://x.com/ezcoptery/status/2126289733588254724",
+      "created_at": "2026-11-27T12:19:11.000Z",
+      "author_username": "ezcoptery",
+      "author_name": "⚪ ez",
+      "text": "@paras_raju_ @smokisevdalisi New rust one isn't",
+      "on_post_id": "2126265764357288201",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 3,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 252,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126214743434363260",
+      "url": "https://x.com/SubhadipShips/status/2126214743434363260",
+      "created_at": "2026-11-27T07:21:12.000Z",
+      "author_username": "SubhadipShips",
+      "author_name": "Sub 🌱",
+      "text": "@paras_raju_ The checks part should be a human part",
+      "on_post_id": "2126176509639471476",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 16,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2126178525413802021",
+      "url": "https://x.com/kernullist/status/2126178525413802021",
+      "created_at": "2026-11-27T04:57:17.000Z",
+      "author_username": "kernullist",
+      "author_name": "kernullist",
+      "text": "@paras_raju_ Thanks! Yes, I plan to introduce that step right after teaching them the basics",
+      "on_post_id": "2126176177823862817",
+      "replied_by_me": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 43,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2121998453366562817",
+      "url": "https://x.com/NabhaniMehdi/status/2121998453366562817",
+      "created_at": "2026-11-15T16:07:10.000Z",
+      "author_username": "NabhaniMehdi",
+      "author_name": "Mehdi Nabhani",
+      "text": "@paras_raju_ Catching the existing code placeholder alone would save people from shipping broken files. Running it as a pre-commit hook stops those before they ever reach a PR.",
+      "on_post_id": "2121896760675119218",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 2,
+        "bookmark_count": 0
+      }
+    }
+  ],
+  "notes": [
+    "Snapshot taken from public X reads for @paras_raju_ (user id 2120408171311517696). This file does not refresh on its own.",
+    "All 42 posts currently listed on the account are included, matching the profile tweet_count.",
+    "There were no quote posts or reposts in this set.",
+    "Comments were collected from an X search for to:paras_raju_ (18 results, then a follow-up page with 0 results) and from the mentions timeline (10 results, then a follow-up page with 0 results). His own thread replies that appeared in the to: search were excluded from comments and mentions.",
+    "The mentions timeline only returned the 10 most recent mentions (back to 2026-11-27). The 2026-11-15 comment from @NabhaniMehdi was found via the to:paras_raju_ search and is included in both comments and mentions because it replies to him and mentions him.",
+    "Expanding the mention @v3 failed because that user is suspended; the posts that mention v3 are still included.",
+    "The plumber launch post (2121896760675119218) is longer than 280 characters; the full text comes from X's note_post field. Other posts used the text field returned by X.",
+    "t.co short links in post text were replaced with the expanded_url (or unwound_url) from X entities when that expansion was returned.",
+    "Like, reply, retweet, quote, bookmark, and impression counts are public_metrics as returned by X at snapshot time. Some detail lookups used retweet_count under the name repost_count; those were mapped to retweet_count.",
+    "replied_by_me is true when one of his 42 posts is a direct reply to that comment id.",
+    "created_at values are the UTC timestamps returned by X (suffix Z). generated_at is in IST (UTC+05:30)."
+  ]
+}
