@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:53:55+05:30",
+  "generated_at": "2026-11-30T08:55:47+05:30",
   "profile": {
     "id": "2120408171311517696",
     "username": "paras_raju_",
@@ -10,11 +10,28 @@
     "public_metrics": {
       "followers_count": 0,
       "following_count": 5,
-      "tweet_count": 43,
+      "tweet_count": 44,
       "like_count": 4
     }
   },
   "posts": [
+    {
+      "id": "2127068333321465898",
+      "url": "https://x.com/paras_raju_/status/2127068333321465898",
+      "created_at": "2026-11-29T15:53:04.000Z",
+      "text": "one git worktree per agent task sounds clean until every worktree wants its own 900mb node_modules. the parallel agents era is quietly a disk space problem",
+      "type": "post",
+      "in_reply_to_username": null,
+      "in_reply_to_id": null,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 10,
+        "bookmark_count": 0
+      }
+    },
     {
       "id": "2127051548434010460",
       "url": "https://x.com/paras_raju_/status/2127051548434010460",
@@ -28,7 +45,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 2,
+        "impression_count": 5,
         "bookmark_count": 0
       }
     },
@@ -45,7 +62,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 22,
+        "impression_count": 35,
         "bookmark_count": 0
       }
     },
@@ -62,7 +79,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 0,
+        "impression_count": 1,
         "bookmark_count": 0
       }
     },
@@ -79,7 +96,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 16,
+        "impression_count": 18,
         "bookmark_count": 0
       }
     },
@@ -130,7 +147,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 12,
+        "impression_count": 13,
         "bookmark_count": 0
       }
     },
@@ -198,7 +215,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 181,
+        "impression_count": 184,
         "bookmark_count": 0
       }
     },
@@ -215,7 +232,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 11,
+        "impression_count": 12,
         "bookmark_count": 0
       }
     },
@@ -232,7 +249,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 4,
+        "impression_count": 5,
         "bookmark_count": 0
       }
     },
@@ -249,7 +266,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 7,
+        "impression_count": 8,
         "bookmark_count": 0
       }
     },
@@ -385,7 +402,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 12,
+        "impression_count": 13,
         "bookmark_count": 0
       }
     },
@@ -402,7 +419,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 13,
+        "impression_count": 14,
         "bookmark_count": 0
       }
     },
@@ -419,7 +436,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 3072,
+        "impression_count": 3074,
         "bookmark_count": 1
       }
     },
@@ -436,7 +453,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 44,
+        "impression_count": 48,
         "bookmark_count": 0
       }
     },
@@ -538,7 +555,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 41,
+        "impression_count": 42,
         "bookmark_count": 0
       }
     },
@@ -555,7 +572,7 @@
         "reply_count": 0,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 16,
+        "impression_count": 17,
         "bookmark_count": 0
       }
     },
@@ -563,7 +580,7 @@
       "id": "2122296492887101842",
       "url": "https://x.com/paras_raju_/status/2122296492887101842",
       "created_at": "2026-11-16T11:51:28.000Z",
-      "text": "also on npm https://t.co/PBZLdVe0G8",
+      "text": "also on npm https://www.npmjs.com/package/hexlens",
       "type": "reply",
       "in_reply_to_username": "paras_raju_",
       "in_reply_to_id": "2122296355263504621",
@@ -580,7 +597,7 @@
       "id": "2122296355263504621",
       "url": "https://x.com/paras_raju_/status/2122296355263504621",
       "created_at": "2026-11-16T11:50:56.000Z",
-      "text": "made a thing that tells you what a binary is actually made of\n\npoint it at an exe, elf, mach-o or wasm file and it shows the compiler, language, libraries, security flags and whether it's packed. no ghidra or ida, just node\n\nnpx hexlens analyze ./yourfile\n\nhttps://t.co/Dzp2MoshA4",
+      "text": "made a thing that tells you what a binary is actually made of\n\npoint it at an exe, elf, mach-o or wasm file and it shows the compiler, language, libraries, security flags and whether it's packed. no ghidra or ida, just node\n\nnpx hexlens analyze ./yourfile\n\nhttps://github.com/parasraju/hexlens",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -597,7 +614,7 @@
       "id": "2121916577217933635",
       "url": "https://x.com/paras_raju_/status/2121916577217933635",
       "created_at": "2026-11-15T10:41:49.000Z",
-      "text": "@v3 the tool is plumber. no llm, runs offline, checks for leaked keys, risky github actions and ai leftovers\n\nnpx plumber-linter\n\nhttps://t.co/eiJl0lgqDV\nhttps://t.co/if8RIs631g",
+      "text": "@v3 the tool is plumber. no llm, runs offline, checks for leaked keys, risky github actions and ai leftovers\n\nnpx plumber-linter\n\nhttps://plumber-7dv.pages.dev/\nhttps://github.com/parasraju/plumber",
       "type": "reply",
       "in_reply_to_username": "paras_raju_",
       "in_reply_to_id": "2121916411081523222",
@@ -733,7 +750,7 @@
       "id": "2121896760675119218",
       "url": "https://x.com/paras_raju_/status/2121896760675119218",
       "created_at": "2026-11-15T09:23:05.000Z",
-      "text": "AI agents love leaving API keys and \"// ... existing code ...\" in your commits\n\nso I built plumber. it scans your repo and GitHub Actions for leaked secrets, dead code and sketchy workflow stuff. no LLM, runs offline, takes milliseconds\n\nnpx plumber-linter\n\nthere's an MCP server",
+      "text": "AI agents love leaving API keys and \"// ... existing code ...\" in your commits\n\nso I built plumber. it scans your repo and GitHub Actions for leaked secrets, dead code and sketchy workflow stuff. no LLM, runs offline, takes milliseconds\n\nnpx plumber-linter\n\nthere's an MCP server too if you want Claude Code or Cursor to run it for you\n\nhttp://github.com/parasraju/plumber",
       "type": "post",
       "in_reply_to_username": null,
       "in_reply_to_id": null,
@@ -749,6 +766,24 @@
   ],
   "comments": [
     {
+      "id": "2127083362670060005",
+      "url": "https://x.com/rollacode/status/2127083362670060005",
+      "created_at": "2026-11-29T16:52:47.000Z",
+      "author_username": "rollacode",
+      "author_name": "rollacode",
+      "text": "@paras_raju_ The dependencies can outweigh the change itself. Are you reinstalling with npm in each worktree, or using a shared package store?",
+      "on_post_id": "2127068333321465898",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 5,
+        "bookmark_count": 0
+      }
+    },
+    {
       "id": "2126901880295166117",
       "url": "https://x.com/FUCORY/status/2126901880295166117",
       "created_at": "2026-11-29T04:51:38.000Z",
@@ -759,10 +794,10 @@
       "replied_by_me": false,
       "public_metrics": {
         "like_count": 1,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 24,
+        "impression_count": 39,
         "bookmark_count": 0
       }
     },
@@ -888,7 +923,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 255,
+        "impression_count": 256,
         "bookmark_count": 0
       }
     },
@@ -924,31 +959,49 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 43,
-        "bookmark_count": 0
-      }
-    },
-    {
-      "id": "2121998453366562817",
-      "url": "https://x.com/NabhaniMehdi/status/2121998453366562817",
-      "created_at": "2026-11-15T16:07:10.000Z",
-      "author_username": "NabhaniMehdi",
-      "author_name": "Mehdi Nabhani",
-      "text": "@paras_raju_ Catching the existing code placeholder alone would save people from shipping broken files. Running it as a pre-commit hook stops those before they ever reach a PR.",
-      "on_post_id": "2121896760675119218",
-      "replied_by_me": false,
-      "public_metrics": {
-        "like_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0,
-        "quote_count": 0,
-        "impression_count": 2,
+        "impression_count": 44,
         "bookmark_count": 0
       }
     }
   ],
   "mentions": [
     {
+      "id": "2127083362670060005",
+      "url": "https://x.com/rollacode/status/2127083362670060005",
+      "created_at": "2026-11-29T16:52:47.000Z",
+      "author_username": "rollacode",
+      "author_name": "rollacode",
+      "text": "@paras_raju_ The dependencies can outweigh the change itself. Are you reinstalling with npm in each worktree, or using a shared package store?",
+      "on_post_id": "2127068333321465898",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 5,
+        "bookmark_count": 0
+      }
+    },
+    {
+      "id": "2127063188084830364",
+      "url": "https://x.com/Jacob_Parece/status/2127063188084830364",
+      "created_at": "2026-11-29T15:32:37.000Z",
+      "author_username": "Jacob_Parece",
+      "author_name": "J P",
+      "text": "@FUCORY @paras_raju_ I think it’s better to have tools around the repo that allow an agent to understand clearly and concisely the meaning of the meta-language (code comments, and implementation details) in that respect code comments serve as a well.typed map of why/not.",
+      "on_post_id": "2126901880295166117",
+      "replied_by_me": false,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0,
+        "impression_count": 8,
+        "bookmark_count": 0
+      }
+    },
+    {
       "id": "2126901880295166117",
       "url": "https://x.com/FUCORY/status/2126901880295166117",
       "created_at": "2026-11-29T04:51:38.000Z",
@@ -959,10 +1012,10 @@
       "replied_by_me": false,
       "public_metrics": {
         "like_count": 1,
-        "reply_count": 0,
+        "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 24,
+        "impression_count": 39,
         "bookmark_count": 0
       }
     },
@@ -1088,7 +1141,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 255,
+        "impression_count": 256,
         "bookmark_count": 0
       }
     },
@@ -1124,7 +1177,7 @@
         "reply_count": 1,
         "retweet_count": 0,
         "quote_count": 0,
-        "impression_count": 43,
+        "impression_count": 44,
         "bookmark_count": 0
       }
     },
@@ -1135,7 +1188,7 @@
       "author_username": "NabhaniMehdi",
       "author_name": "Mehdi Nabhani",
       "text": "@paras_raju_ Catching the existing code placeholder alone would save people from shipping broken files. Running it as a pre-commit hook stops those before they ever reach a PR.",
-      "on_post_id": "2121896760675119218",
+      "on_post_id": null,
       "replied_by_me": false,
       "public_metrics": {
         "like_count": 1,
@@ -1149,10 +1202,10 @@
   ],
   "notes": [
     "Snapshot taken from public X reads for @paras_raju_ (user id 2120408171311517696). This file does not refresh on its own.",
-    "All 43 posts currently listed on the account are included, matching the profile tweet_count.",
+    "All 44 posts currently listed on the account are included, matching the profile tweet_count.",
     "There were no quote posts or reposts in this set.",
-    "Comments were collected from an X search for to:paras_raju_ (18 results across 2 page(s), last page 0) and from the mentions timeline (10 results across 2 page(s), last page 0). His own posts were excluded from comments and mentions.",
-    "The mentions timeline returned 10 mention(s) (oldest at 2026-11-27T04:57:17.000Z). Older mentions may still appear if they showed up in the to:paras_raju_ search.",
+    "Comments were collected from an X search for to:paras_raju_ (19 results across 2 page(s), last page 0) and from the mentions timeline (12 results across 2 page(s), last page 0). His own posts were excluded from comments and mentions.",
+    "The mentions timeline returned 12 mention(s) (oldest at 2026-11-27T04:57:17.000Z). Older mentions may still appear if they showed up in the to:paras_raju_ search.",
     "replied_by_me is true when one of his posts is a direct reply to that comment id.",
     "Like, reply, retweet, quote, bookmark, and impression counts are public_metrics as returned by X at snapshot time.",
     "created_at values are the UTC timestamps returned by X (suffix Z). generated_at is in IST (UTC+05:30)."
